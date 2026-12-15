@@ -28,3 +28,5 @@ VS Code에서 Python 및 Python Debugger 확장을 설치하고 `Python: Select 
 - [3강 웨이퍼 데이터 전처리](3ch/README.md)
 
 - [4강 Dataset 제작 및 학습 전 검증](4ch/README.md)
+
+- [5강 CNN 구조 설계](5ch/README.md)
