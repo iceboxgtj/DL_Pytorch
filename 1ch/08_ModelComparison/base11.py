@@ -9,7 +9,7 @@ from sklearn.metrics import accuracy_score
 from sklearn.metrics import confusion_matrix
 from sklearn.metrics import classification_report
 
-df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+df = pd.read_pickle(Path(__file__).resolve().parents[2] / "data" / "LSWMD.pkl")
 
 def normalize_label(_v):
     while isinstance(_v, (list, tuple, np.ndarray)):

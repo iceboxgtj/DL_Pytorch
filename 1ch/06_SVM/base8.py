@@ -9,7 +9,7 @@ from sklearn.neighbors import KNeighborsClassifier
 
 
 
-df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+df = pd.read_pickle(Path(__file__).resolve().parents[2] / "data" / "LSWMD.pkl")
 
 # 결함 유형이 없는 데이터 제거
 df = df.dropna(subset=["failureType"])

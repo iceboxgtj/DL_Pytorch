@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 import cv2
 
-df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+df = pd.read_pickle(Path(__file__).resolve().parents[2] / "data" / "LSWMD.pkl")
 wafer = df["waferMap"].iloc[2].astype("uint8")
 wafer_vis = (wafer * 127).astype(np.uint8)  # 0->0, 1->127, 2->254
 

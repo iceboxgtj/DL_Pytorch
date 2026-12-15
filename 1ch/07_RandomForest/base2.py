@@ -11,7 +11,7 @@ def normalize_label(_v):
         return None
     return str(_v).strip() or None
 
-df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+df = pd.read_pickle(Path(__file__).resolve().parents[2] / "data" / "LSWMD.pkl")
 
 df["label"] = df["failureType"].apply(normalize_label)
 

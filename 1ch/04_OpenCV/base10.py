@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import cv2
 
-df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+df = pd.read_pickle(Path(__file__).resolve().parents[2] / "data" / "LSWMD.pkl")
 
 wafer = df["waferMap"].iloc[0].astype("uint8")
 

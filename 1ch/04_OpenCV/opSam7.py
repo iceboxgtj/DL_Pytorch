@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 import cv2
 
-df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+df = pd.read_pickle(Path(__file__).resolve().parents[2] / "data" / "LSWMD.pkl")
 wafer = df["waferMap"].iloc[2].astype("uint8")
 
 blurred = cv2.GaussianBlur(wafer, (3, 3), 0)

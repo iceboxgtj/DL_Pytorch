@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-folder = Path(__file__).resolve().parents[1] / "data"
+folder = Path(__file__).resolve().parents[2] / "data"
 source = folder / "LSWMD_Ori.pkl"
 target = folder / "LSWMD_sample.pkl"
 if not source.exists():
