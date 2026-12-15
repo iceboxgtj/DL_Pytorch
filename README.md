@@ -32,3 +32,5 @@ VS Code에서 Python 및 Python Debugger 확장을 설치하고 `Python: Select 
 - [5강 CNN 구조 설계](5ch/README.md)
 
 - [6강 딥러닝 학습 루프 완성](6ch/README.md)
+
+- [7강 CNN 심화 및 프로젝트 완성](7ch/README.md)

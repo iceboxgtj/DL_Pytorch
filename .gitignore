@@ -8,3 +8,5 @@ __pycache__/
 2ch/data/MNIST/
 3ch/02_Visualization_Ex/edge.png
 3ch/05_ClassBalancing/balance_comparison.png
+!7ch/models/*.pth
+7ch/models/generated/
