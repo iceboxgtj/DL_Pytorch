@@ -1,0 +1,38 @@
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import cv2
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score
+
+# 데이터 로딩
+df = pd.read_pickle(Path(__file__).resolve().parents[1] / "data" / "LSWMD.pkl")
+
+# 결측치 제거
+df = df.dropna(subset=["failureType"])
+
+# 예시로 2개 클래스만 사용
+
+#classes = df["failureType"].value_counts().index[:2]
+#df = df[df["failureType"].isin(classes)]
+def normalize_label(_v):
+    while isinstance(_v, (list, tuple, np.ndarray)):
+        if len(_v) == 0:
+            return None
+        _v = _v[0]
+    if pd.isna(_v):
+        return None
+    return str(_v).strip() or None
+
+df["label"] = df["failureType"].apply(normalize_label)
+df = df.dropna(subset=["label"])
+
+top_classes = df["label"].value_counts().index[:2].tolist()
+df = df[df["label"].isin(top_classes)]
+
+print(f"top_classes : \n{top_classes}")
+
+
+
+print(df["label"].value_counts())

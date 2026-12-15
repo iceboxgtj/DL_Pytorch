@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.pth
+1ch/01_Python/data.csv
+1ch/01_Python/sample.csv
