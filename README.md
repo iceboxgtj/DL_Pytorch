@@ -24,3 +24,5 @@ VS Code에서 Python 및 Python Debugger 확장을 설치하고 `Python: Select 
 ## 공통 웨이퍼 데이터
 
 강사가 제공한 신뢰할 수 있는 `LSWMD.pkl`을 저장소 최상위 `data/LSWMD.pkl`에 한 번만 복사합니다. 모든 챕터에서 이 경로를 공유합니다. 기존 `1ch/data/LSWMD.pkl`은 새 위치로 이동하세요. PKL 파일은 공개 저장소에 포함하지 않습니다. MNIST 및 챕터별 모델 파일은 기존 챕터별 경로를 유지합니다.
+
+- [3강 웨이퍼 데이터 전처리](3ch/README.md)
