@@ -1,3 +1,19 @@
 # DL_Pytorch
 
+Python 3.13 기반 딥러닝 강의 실습 저장소입니다. 모든 챕터는 최상위 폴더의 `.venv` 및 `requirements.txt`를 공통으로 사용합니다.
+
+## 공통 개발 환경 (Windows PowerShell)
+
+저장소 최상위 `DL_Pytorch` 폴더에서 실행합니다.
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python 1ch/check_environment.py
+code .
+```
+
+VS Code에서 Python 및 Python Debugger 확장을 설치하고 `Python: Select Interpreter`에서 `.venv/Scripts/python.exe`를 선택합니다. 각 실습 파일을 열고 F5로 실행합니다. 가상환경은 Git에 등록하지 않습니다. 이후 챕터에 필요한 모듈은 최상위 `requirements.txt`에서 통합 관리합니다.
+
 - [1강 Python 및 머신러닝 워밍업](1ch/README.md)

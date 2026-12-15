@@ -1,13 +1,9 @@
 # 1강 Python 기초 리빌드 & 머신러닝 워밍업
 
-Windows PowerShell (1ch 폴더에서 실행):
+공통 가상환경과 모듈 설치 방법은 [최상위 README](../README.md)를 참고하세요.
 
-```powershell
-py -3.13 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe check_environment.py
-```
-VS Code에서 `1ch` 폴더를 열고 Python 및 Python Debugger 확장을 설치합니다. Python 인터프리터를 `.venv/Scripts/python.exe`로 선택한 다음, 실행할 `.py` 파일을 열고 F5를 누릅니다. `.vscode/launch.json`은 현재 파일을 직접 실행하도록 구성했습니다.
+저장소 최상위 `DL_Pytorch` 폴더를 VS Code에서 열고 공통 `.venv` 인터프리터를 선택한 후, 실행할 `.py` 파일에서 F5를 누릅니다. 환경 확인은 최상위 폴더에서 `python 1ch/check_environment.py`로 실행합니다.
+
 실제 웨이퍼 실습은 `data/LSWMD.pkl`이 필요합니다. 원본은 강사에게 제공받아 `1ch/data/`에 복사합니다. 공개 저장소에는 데이터 재배포 권한이 확인되지 않아 원본 PKL을 포함하지 않습니다. 데이터 포함 배포용 ZIP은 별도로 제공할 수 있습니다. `03_Pandas/datafileSamll.py`는 선택 실습으로 1.95GB 원본 파일을 별도로 필요로 합니다.
 
 | PDF 페이지 | 폴더 | 실행 순서 |
