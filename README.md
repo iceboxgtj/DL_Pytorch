@@ -17,3 +17,6 @@ code .
 VS Code에서 Python 및 Python Debugger 확장을 설치하고 `Python: Select Interpreter`에서 `.venv/Scripts/python.exe`를 선택합니다. 각 실습 파일을 열고 F5로 실행합니다. 가상환경은 Git에 등록하지 않습니다. 이후 챕터에 필요한 모듈은 최상위 `requirements.txt`에서 통합 관리합니다.
 
 - [1강 Python 및 머신러닝 워밍업](1ch/README.md)
+- [2강 딥러닝 개념 기초](2ch/README.md)
+
+2강부터 PyTorch와 torchvision을 사용합니다. 기존 가상환경에서 `python -m pip install -r requirements.txt`를 다시 실행하세요. CPU 실습 기준이며 CUDA 전용 설치는 선택 사항입니다.

@@ -5,3 +5,4 @@ __pycache__/
 *.pth
 1ch/01_Python/data.csv
 1ch/01_Python/sample.csv
+2ch/data/MNIST/
